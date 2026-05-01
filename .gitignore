@@ -1,0 +1,15 @@
+# Environments
+.env
+
+# Database files
+store.db
+store.db-shm
+store.db-wal
+# (atau bisa dipersingkat dengan menulis: store.db* )
+
+# Build/Compiled Binary files
+gojabot
+
+# Session / Temp folders
+jadibot_sessions/
+scratch/
